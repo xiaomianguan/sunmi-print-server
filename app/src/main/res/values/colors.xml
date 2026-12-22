@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 1 palette: Deep Orange primary, Teal accent -->
+    <color name="primary">#FF5722</color>          <!-- Deep Orange 500 -->
+    <color name="primary_dark">#E64A19</color>     <!-- Deep Orange 700 -->
+    <color name="accent">#009688</color>           <!-- Teal 500 -->
+    <color name="accent_dark">#00796B</color>      <!-- Teal 700 -->
+
+    <!-- Header state colors -->
+    <color name="header_enabled">#388E3C</color>       <!-- Green 700 -->
+    <color name="header_enabled_dark">#1B5E20</color>  <!-- Green 900 -->
+    <color name="header_disabled">#D32F2F</color>      <!-- Red 700 -->
+    <color name="header_disabled_dark">#B71C1C</color> <!-- Red 900 -->
+
+    <color name="window_background">#EEEEEE</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_muted">#9E9E9E</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="state_good">#2E7D32</color>
+    <color name="state_warn">#EF6C00</color>
+    <color name="state_bad">#C62828</color>
+    <color name="log_background">#F5F5F5</color>
+    <color name="header_subtitle">#E6FFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

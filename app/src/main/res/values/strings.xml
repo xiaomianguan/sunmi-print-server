@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App / header / cards / buttons -->
+    <string name="app_name">Sunmi Print Server</string>
+    <string name="toolbar_subtitle">Bluetooth printer bridge</string>
+    <string name="server_status_label">SERVER STATUS</string>
+    <string name="fab_start">Start print server</string>
+    <string name="fab_stop">Stop print server</string>
+    <string name="title_printer">Built-in printer</string>
+    <string name="title_connect">Connect a device</string>
+    <string name="title_options">Options</string>
+    <string name="title_log">Activity log</string>
+    <string name="title_language">Language</string>
+    <string name="switch_boot">Start automatically on boot</string>
+    <string name="switch_sumup">SumUp / Bixolon printer mode</string>
+    <string name="switch_root">Root enhancements</string>
+    <string name="sumup_hint">Advertises the terminal as a Bixolon SPP-R210 (Bluetooth name SPP-R210) so SumUp Business lists it as a Bluetooth printer. RawBT and Loyverse continue to work; turn this off to restore the previous Bluetooth name.</string>
+    <string name="root_hint">Uses root when available (su, or the P1 root daemon) to auto-confirm pairing dialogs and keep discoverability active on ROMs that block the hidden API. Not required — every other feature works without root.</string>
+    <string name="btn_discoverable">Make discoverable</string>
+    <string name="btn_test_print">Print test receipt</string>
+    <string name="btn_clear_log">Clear log</string>
+    <string name="btn_copy_log">Copy log</string>
+    <string name="connect_help">1. Start the server with the round button at the top of the page. The terminal becomes discoverable automatically.\n2. On the other phone or tablet, pair the Bluetooth device shown above.\n3. Choose it in RawBT, Loyverse POS (Other model → Bluetooth), SumUp Business (Printer → Add printer → Bluetooth) or any ESC/POS printing app.\n\nSumUp mode advertises the terminal as SPP-R210 so SumUp lists it. If a pairing dialog appears on the terminal, tap Pair to accept.</string>
+    <string name="language_system">Follow system</string>
+    <string name="language_english">English</string>
+    <string name="language_chinese">简体中文</string>
+
+    <!-- Initial values / server status -->
+    <string name="state_stopped">Print server stopped</string>
+    <string name="state_waiting_bt">Waiting for Bluetooth…</string>
+    <string name="state_printing_for">Printing for %1$s</string>
+    <string name="state_waiting_client">Waiting for a Bluetooth client</string>
+    <string name="state_bt_error">Bluetooth error: %1$s</string>
+    <string name="state_starting">Starting…</string>
+    <string name="bt_checking">Bluetooth: checking…</string>
+    <string name="bt_unavailable">Bluetooth: not available on this device</string>
+    <string name="bt_info">Bluetooth: %1$s</string>
+    <string name="bt_on">on</string>
+    <string name="bt_off">off</string>
+    <string name="discoverable_yes">Discoverable: yes — visible to nearby devices</string>
+    <string name="discoverable_no">Discoverable: no — tap below to pair a new device</string>
+    <string name="listener_idle_default">SPP listener: idle</string>
+    <string name="listener_status">SPP listener: %1$s</string>
+    <string name="listener_status_error">SPP listener: %1$s (%2$s)</string>
+    <string name="listener_active">active</string>
+    <string name="listener_idle">idle</string>
+    <string name="client_none">Client: none</string>
+    <string name="client_connected">Client: %1$s</string>
+    <string name="client_connected_addr">Client: %1$s (%2$s)</string>
+    <string name="counters_initial">Received 0 B  •  Forwarded 0 B  •  Jobs 0</string>
+    <string name="counters_format">Received %1$s  •  Forwarded %2$s  •  Jobs %3$d</string>
+
+    <!-- Printer -->
+    <string name="printer_not_connected">Printer service: not connected</string>
+    <string name="printer_state_connected">Printer service: connected — %1$s</string>
+    <string name="printer_model_label">Model</string>
+    <string name="printer_fw_label">FW</string>
+    <string name="printer_svc_label">Svc</string>
+    <string name="printer_serial">Serial %1$s</string>
+    <string name="printer_last_error">Last error: %1$s</string>
+    <string name="printer_state_ready">Ready</string>
+    <string name="printer_state_preparing">Preparing printer</string>
+    <string name="printer_state_comm_error">Communication error</string>
+    <string name="printer_state_paper_out">Out of paper</string>
+    <string name="printer_state_overheat">Print head overheat</string>
+    <string name="printer_state_cover_open">Cover open</string>
+    <string name="printer_state_cutter_error">Cutter error</string>
+    <string name="printer_state_cutter_recovered">Cutter recovered</string>
+    <string name="printer_state_black_mark">Black mark not found</string>
+    <string name="printer_state_no_printer">No printer detected</string>
+    <string name="printer_state_fw_failed">Firmware update failed</string>
+    <string name="printer_state_unknown">Unknown</string>
+    <string name="printer_state_other">State %1$d</string>
+    <string name="printer_error_send_failed">send failed</string>
+    <string name="printer_error_not_connected">printer service not connected</string>
+
+    <!-- Root status and logs -->
+    <string name="root_features_off">Root features off</string>
+    <string name="root_status_off">Root features off</string>
+    <string name="root_status_enabled_idle">Enabled - start the server to probe root</string>
+    <string name="root_status_checking">Checking root...</string>
+    <string name="root_status_helper_ready_p1">Root helper ready (P1 daemon): auto-confirm pairing enabled</string>
+    <string name="root_status_not_available">Root not available - using rootless mode</string>
+    <string name="root_status_access_denied">Root access not granted - using rootless mode</string>
+    <string name="root_status_helper_ready">Root helper ready: %1$s</string>
+    <string name="root_status_helper_blocked">Root shell works, but the helper cannot run here</string>
+    <string name="root_status_helper_blocked_detail">Root shell works, but the helper cannot run here (%1$s)</string>
+    <string name="root_log_discoverable">Root discoverable: %1$s</string>
+    <string name="root_log_no_response">no response</string>
+    <string name="root_log_failed">failed</string>
+    <string name="root_log_pairing">Pairing %1$s: %2$s</string>
+
+    <!-- Snackbars -->
+    <string name="snack_stopping_server">Stopping print server…</string>
+    <string name="snack_starting_server">Starting print server…</string>
+    <string name="snack_sumup_on">SumUp mode on — advertising as SPP-R210</string>
+    <string name="snack_sumup_off">SumUp mode off — Bluetooth name restored</string>
+    <string name="snack_root_on">Root features enabled — grant root if prompted</string>
+    <string name="snack_root_off">Root features disabled (rootless mode)</string>
+    <string name="snack_test_sent">Test receipt sent to printer</string>
+    <string name="snack_printer_not_ready">Printer service not ready yet</string>
+    <string name="snack_no_adapter">No Bluetooth adapter</string>
+    <string name="snack_bt_off">Bluetooth is off — start the server first</string>
+    <string name="snack_discoverable_root">Discoverability requested via root</string>
+    <string name="snack_discoverable_kept">Bluetooth discoverable (kept on)</string>
+    <string name="snack_discoverable_error">Could not request discoverability: %1$s</string>
+    <string name="snack_log_copied">Log copied to clipboard</string>
+    <string name="snack_log_empty">Log is empty</string>
+    <string name="snack_log_copy_error">Could not copy log: %1$s</string>
+    <string name="clipboard_unavailable">clipboard unavailable</string>
+    <string name="clip_log_label">Sunmi Print Server log</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Print server</string>
+    <string name="notification_channel_desc">Bluetooth print server status</string>
+    <string name="notification_status_stopped">Stopped</string>
+    <string name="notification_action_stop">Stop</string>
+
+    <!-- Activity log (engine) -->
+    <string name="log_server_started">Print server started</string>
+    <string name="log_no_bt_adapter">No Bluetooth adapter on this device</string>
+    <string name="log_bt_off_enabling">Bluetooth is off - enabling</string>
+    <string name="log_bt_enable_failed">Could not enable Bluetooth automatically</string>
+    <string name="log_bt_enable_error">Enable Bluetooth failed: %1$s</string>
+    <string name="log_bt_name_set">Bluetooth name set to %1$s</string>
+    <string name="log_bt_name_set_failed">Could not change Bluetooth name to %1$s</string>
+    <string name="log_bt_rename_error">Bluetooth rename failed: %1$s</string>
+    <string name="log_bt_name_restored">Bluetooth name restored to %1$s</string>
+    <string name="log_bt_name_restore_failed">Could not restore Bluetooth name to %1$s</string>
+    <string name="log_sumup_on">SumUp mode enabled - advertising as Bixolon SPP-R210</string>
+    <string name="log_sumup_off">SumUp mode disabled - restoring Bluetooth name</string>
+    <string name="log_discoverable_kept">Bluetooth discoverable (kept on)</string>
+    <string name="log_server_stopped">Print server stopped</string>
+    <string name="log_root_enabled">Root features enabled - probing root</string>
+    <string name="log_root_disabled">Root features disabled (rootless mode)</string>
+    <string name="log_bt_state">Bluetooth state: %1$s</string>
+    <string name="bt_state_off">off</string>
+    <string name="bt_state_turning_on">turning on</string>
+    <string name="bt_state_on">on</string>
+    <string name="bt_state_turning_off">turning off</string>
+    <string name="bt_state_other">state %1$d</string>
+    <string name="log_auto_confirming_pairing">Auto-confirming pairing with %1$s</string>
+    <string name="log_auto_confirmed_pairing">Auto-confirmed pairing with %1$s</string>
+    <string name="log_auto_confirm_failed">Auto-confirm failed for %1$s - use the pairing dialog</string>
+    <string name="log_pairing_request">Pairing request from %1$s (variant %2$d)</string>
+    <string name="log_pairing_tap_pair">Tap Pair on the dialog to accept</string>
+    <string name="log_paired_with">Paired with %1$s</string>
+    <string name="log_unpaired_from">Unpaired from %1$s</string>
+    <string name="log_listening_secure">Bluetooth listening for clients (SPP)</string>
+    <string name="log_listening_insecure">Bluetooth listening for clients (SPP, insecure)</string>
+    <string name="log_listen_error">Bluetooth listen error: %1$s</string>
+    <string name="log_job_started">Print job #%1$d started</string>
+    <string name="log_cut_forwarded">Cut command forwarded</string>
+    <string name="log_image_forwarded">Image data forwarded</string>
+    <string name="log_drawer_ignored">Cash drawer command ignored (P1 has no drawer port)</string>
+    <string name="log_client_connected">Client connected: %1$s</string>
+    <string name="log_client_connected_addr">Client connected: %1$s (%2$s)</string>
+    <string name="log_client_disconnected">Client disconnected</string>
+    <string name="log_client_disconnected_name">Client disconnected: %1$s</string>
+    <string name="log_printer_connected">Connected to Sunmi printer service</string>
+    <string name="log_printer_disconnected">Printer service disconnected</string>
+    <string name="log_printer_info">Printer info: model=%1$s serial=%2$s fw=%3$s svc=%4$s</string>
+    <string name="log_printer_state">Printer state: %1$s</string>
+    <string name="log_printer_error">Printer reported error %1$d</string>
+    <string name="log_printer_error_detail">Printer reported error %1$d: %2$s</string>
+    <string name="log_test_print_not_connected">Test print: printer service not connected yet</string>
+    <string name="log_test_receipt_sent">Test receipt sent to printer</string>
+    <string name="spp_error_no_adapter">No Bluetooth adapter</string>
+    <string name="spp_error_permission_denied">Bluetooth permission denied</string>
+    <string name="spp_error_unknown">unknown error</string>
+</resources>

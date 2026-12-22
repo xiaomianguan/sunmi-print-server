@@ -1,0 +1,29 @@
+# Gradle / Android build outputs
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# Generated native helper (rebuilt by native/build.sh)
+native/libsmprintroot.so
+native/*.o
+app/src/main/assets/libsmprintroot.so
+
+# Local configuration
+local.properties
+
+# IDE / editor files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.DS_Store
+Thumbs.db
