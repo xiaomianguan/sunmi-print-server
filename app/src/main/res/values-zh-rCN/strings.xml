@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 应用 / 顶栏 / 卡片 / 按钮 -->
+    <string name="app_name">商米打印服务器</string>
+    <string name="toolbar_subtitle">蓝牙打印桥接</string>
+    <string name="server_status_label">服务器状态</string>
+    <string name="fab_start">启动打印服务器</string>
+    <string name="fab_stop">停止打印服务器</string>
+    <string name="title_printer">内置打印机</string>
+    <string name="title_connect">连接设备</string>
+    <string name="title_options">选项</string>
+    <string name="title_log">活动日志</string>
+    <string name="title_language">语言</string>
+    <string name="switch_boot">开机自动启动</string>
+    <string name="switch_sumup">SumUp / Bixolon 打印机模式</string>
+    <string name="switch_root">Root 增强功能</string>
+    <string name="sumup_hint">将终端广播为 Bixolon SPP-R210（蓝牙名称 SPP-R210），以便 SumUp Business 将其识别为蓝牙打印机。RawBT 和 Loyverse 仍可正常使用；关闭此选项可恢复之前的蓝牙名称。</string>
+    <string name="root_hint">在可用时使用 root（su 或 P1 root 守护进程）自动确认配对对话框，并在屏蔽隐藏 API 的 ROM 上保持可被发现状态。并非必需 — 其他所有功能无需 root 即可使用。</string>
+    <string name="btn_discoverable">设为可被发现</string>
+    <string name="btn_test_print">打印测试小票</string>
+    <string name="btn_clear_log">清除日志</string>
+    <string name="btn_copy_log">复制日志</string>
+    <string name="connect_help">1. 使用右下角的圆形按钮启动服务器。终端会自动变为可被发现。\n2. 在另一台手机或平板上，配对上文显示的蓝牙设备。\n3. 在 RawBT、Loyverse POS（其他型号 → 蓝牙）、SumUp Business（打印机 → 添加打印机 → 蓝牙）或任何 ESC/POS 打印应用中选择它。\n\nSumUp 模式会将终端广播为 SPP-R210，以便 SumUp 将其列出。如果终端上出现配对对话框，请点击“配对”以接受。</string>
+    <string name="language_system">跟随系统</string>
+    <string name="language_english">English</string>
+    <string name="language_chinese">简体中文</string>
+
+    <!-- 初始值 / 服务器状态 -->
+    <string name="state_stopped">打印服务器已停止</string>
+    <string name="state_waiting_bt">正在等待蓝牙…</string>
+    <string name="state_printing_for">正在为 %1$s 打印</string>
+    <string name="state_waiting_client">正在等待蓝牙客户端</string>
+    <string name="state_bt_error">蓝牙错误：%1$s</string>
+    <string name="state_starting">正在启动…</string>
+    <string name="bt_checking">蓝牙：正在检查…</string>
+    <string name="bt_unavailable">蓝牙：此设备不可用</string>
+    <string name="bt_info">蓝牙：%1$s</string>
+    <string name="bt_on">已开启</string>
+    <string name="bt_off">已关闭</string>
+    <string name="discoverable_yes">可被发现：是 — 附近设备可见</string>
+    <string name="discoverable_no">可被发现：否 — 点击下方按钮配对新设备</string>
+    <string name="listener_idle_default">SPP 监听：空闲</string>
+    <string name="listener_status">SPP 监听：%1$s</string>
+    <string name="listener_status_error">SPP 监听：%1$s（%2$s）</string>
+    <string name="listener_active">运行中</string>
+    <string name="listener_idle">空闲</string>
+    <string name="client_none">客户端：无</string>
+    <string name="client_connected">客户端：%1$s</string>
+    <string name="client_connected_addr">客户端：%1$s（%2$s）</string>
+    <string name="counters_initial">已接收 0 B  •  已转发 0 B  •  任务 0</string>
+    <string name="counters_format">已接收 %1$s  •  已转发 %2$s  •  任务 %3$d</string>
+
+    <!-- 打印机 -->
+    <string name="printer_not_connected">打印机服务：未连接</string>
+    <string name="printer_state_connected">打印机服务：已连接 — %1$s</string>
+    <string name="printer_model_label">型号</string>
+    <string name="printer_fw_label">固件</string>
+    <string name="printer_svc_label">服务</string>
+    <string name="printer_serial">序列号 %1$s</string>
+    <string name="printer_last_error">上次错误：%1$s</string>
+    <string name="printer_state_ready">就绪</string>
+    <string name="printer_state_preparing">打印机准备中</string>
+    <string name="printer_state_comm_error">通信错误</string>
+    <string name="printer_state_paper_out">缺纸</string>
+    <string name="printer_state_overheat">打印头过热</string>
+    <string name="printer_state_cover_open">上盖已打开</string>
+    <string name="printer_state_cutter_error">切刀错误</string>
+    <string name="printer_state_cutter_recovered">切刀已恢复</string>
+    <string name="printer_state_black_mark">未找到黑标</string>
+    <string name="printer_state_no_printer">未检测到打印机</string>
+    <string name="printer_state_fw_failed">固件更新失败</string>
+    <string name="printer_state_unknown">未知</string>
+    <string name="printer_state_other">状态 %1$d</string>
+    <string name="printer_error_send_failed">发送失败</string>
+    <string name="printer_error_not_connected">打印机服务未连接</string>
+
+    <!-- Root 状态和日志 -->
+    <string name="root_features_off">Root 增强功能已关闭</string>
+    <string name="root_status_off">Root 增强功能已关闭</string>
+    <string name="root_status_enabled_idle">已开启 - 启动服务器以检测 root</string>
+    <string name="root_status_checking">正在检查 root...</string>
+    <string name="root_status_helper_ready_p1">Root 助手已就绪（P1 守护进程）：已启用自动确认配对</string>
+    <string name="root_status_not_available">Root 不可用 - 使用无 root 模式</string>
+    <string name="root_status_access_denied">未授予 root 权限 - 使用无 root 模式</string>
+    <string name="root_status_helper_ready">Root 助手已就绪：%1$s</string>
+    <string name="root_status_helper_blocked">Root shell 可用，但助手无法在此运行</string>
+    <string name="root_status_helper_blocked_detail">Root shell 可用，但助手无法在此运行（%1$s）</string>
+    <string name="root_log_discoverable">Root 可被发现：%1$s</string>
+    <string name="root_log_no_response">无响应</string>
+    <string name="root_log_failed">失败</string>
+    <string name="root_log_pairing">配对 %1$s：%2$s</string>
+
+    <!-- 提示条 -->
+    <string name="snack_stopping_server">正在停止打印服务器…</string>
+    <string name="snack_starting_server">正在启动打印服务器…</string>
+    <string name="snack_sumup_on">SumUp 模式已开启 — 广播为 SPP-R210</string>
+    <string name="snack_sumup_off">SumUp 模式已关闭 — 已恢复蓝牙名称</string>
+    <string name="snack_root_on">Root 增强功能已开启 — 如提示请授予 root 权限</string>
+    <string name="snack_root_off">Root 增强功能已关闭（无 root 模式）</string>
+    <string name="snack_test_sent">测试小票已发送到打印机</string>
+    <string name="snack_printer_not_ready">打印机服务尚未就绪</string>
+    <string name="snack_no_adapter">没有蓝牙适配器</string>
+    <string name="snack_bt_off">蓝牙已关闭 — 请先启动服务器</string>
+    <string name="snack_discoverable_root">已通过 root 请求可被发现</string>
+    <string name="snack_discoverable_kept">蓝牙已设为可被发现（保持开启）</string>
+    <string name="snack_discoverable_error">无法请求可被发现：%1$s</string>
+    <string name="snack_log_copied">日志已复制到剪贴板</string>
+    <string name="snack_log_empty">日志为空</string>
+    <string name="snack_log_copy_error">无法复制日志：%1$s</string>
+    <string name="clipboard_unavailable">剪贴板不可用</string>
+    <string name="clip_log_label">商米打印服务器日志</string>
+
+    <!-- 通知 -->
+    <string name="notification_channel_name">打印服务器</string>
+    <string name="notification_channel_desc">蓝牙打印服务器状态</string>
+    <string name="notification_status_stopped">已停止</string>
+    <string name="notification_action_stop">停止</string>
+
+    <!-- 活动日志（引擎） -->
+    <string name="log_server_started">打印服务器已启动</string>
+    <string name="log_no_bt_adapter">此设备没有蓝牙适配器</string>
+    <string name="log_bt_off_enabling">蓝牙已关闭 - 正在尝试开启</string>
+    <string name="log_bt_enable_failed">无法自动开启蓝牙</string>
+    <string name="log_bt_enable_error">开启蓝牙失败：%1$s</string>
+    <string name="log_bt_name_set">蓝牙名称已设为 %1$s</string>
+    <string name="log_bt_name_set_failed">无法将蓝牙名称更改为 %1$s</string>
+    <string name="log_bt_rename_error">蓝牙重命名失败：%1$s</string>
+    <string name="log_bt_name_restored">蓝牙名称已恢复为 %1$s</string>
+    <string name="log_bt_name_restore_failed">无法将蓝牙名称恢复为 %1$s</string>
+    <string name="log_sumup_on">SumUp 模式已开启 - 广播为 Bixolon SPP-R210</string>
+    <string name="log_sumup_off">SumUp 模式已关闭 - 正在恢复蓝牙名称</string>
+    <string name="log_discoverable_kept">蓝牙已设为可被发现（保持开启）</string>
+    <string name="log_server_stopped">打印服务器已停止</string>
+    <string name="log_root_enabled">Root 增强功能已开启 - 正在检测 root</string>
+    <string name="log_root_disabled">Root 增强功能已关闭（无 root 模式）</string>
+    <string name="log_bt_state">蓝牙状态：%1$s</string>
+    <string name="bt_state_off">已关闭</string>
+    <string name="bt_state_turning_on">正在开启</string>
+    <string name="bt_state_on">已开启</string>
+    <string name="bt_state_turning_off">正在关闭</string>
+    <string name="bt_state_other">状态 %1$d</string>
+    <string name="log_auto_confirming_pairing">正在自动确认与 %1$s 的配对</string>
+    <string name="log_auto_confirmed_pairing">已自动确认与 %1$s 的配对</string>
+    <string name="log_auto_confirm_failed">自动确认 %1$s 失败 - 请使用配对对话框</string>
+    <string name="log_pairing_request">来自 %1$s 的配对请求（变体 %2$d）</string>
+    <string name="log_pairing_tap_pair">请在对话框中点击“配对”以接受</string>
+    <string name="log_paired_with">已与 %1$s 配对</string>
+    <string name="log_unpaired_from">已与 %1$s 解除配对</string>
+    <string name="log_listening_secure">蓝牙正在监听客户端（SPP）</string>
+    <string name="log_listening_insecure">蓝牙正在监听客户端（SPP，非加密）</string>
+    <string name="log_listen_error">蓝牙监听错误：%1$s</string>
+    <string name="log_job_started">打印任务 #%1$d 已开始</string>
+    <string name="log_cut_forwarded">切纸命令已转发</string>
+    <string name="log_image_forwarded">图像数据已转发</string>
+    <string name="log_drawer_ignored">已忽略钱箱命令（P1 没有钱箱接口）</string>
+    <string name="log_client_connected">客户端已连接：%1$s</string>
+    <string name="log_client_connected_addr">客户端已连接：%1$s（%2$s）</string>
+    <string name="log_client_disconnected">客户端已断开连接</string>
+    <string name="log_client_disconnected_name">客户端已断开连接：%1$s</string>
+    <string name="log_printer_connected">已连接到商米打印机服务</string>
+    <string name="log_printer_disconnected">打印机服务已断开连接</string>
+    <string name="log_printer_info">打印机信息：型号=%1$s 序列号=%2$s 固件=%3$s 服务=%4$s</string>
+    <string name="log_printer_state">打印机状态：%1$s</string>
+    <string name="log_printer_error">打印机报告错误 %1$d</string>
+    <string name="log_printer_error_detail">打印机报告错误 %1$d：%2$s</string>
+    <string name="log_test_print_not_connected">测试打印：打印机服务尚未连接</string>
+    <string name="log_test_receipt_sent">测试小票已发送到打印机</string>
+    <string name="spp_error_no_adapter">没有蓝牙适配器</string>
+    <string name="spp_error_permission_denied">蓝牙权限被拒绝</string>
+    <string name="spp_error_unknown">未知错误</string>
+</resources>
